@@ -1,0 +1,548 @@
+{
+  "generated_utc": "2026-12-17T23:41:18Z",
+  "sei": {
+    "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+    "payload_ascii_nul_terminated": "10940707075372865514\\x00",
+    "payload_hex": "313039343037303730373533373238363535313400",
+    "payload_decimal": 10940707075372865514,
+    "interpretation_as_seconds_with_10_decimal_places": "1094070707.5372865514",
+    "utc": "2004-09-01T20:31:47.537286+00:00",
+    "utc_plus_3": "2004-09-01T23:31:47.537286+03:00",
+    "status": "байты CONFIRMED; чтение как временной метки — интерпретация; назначение UNVERIFIED"
+  },
+  "files": [
+    {
+      "key": "source_0_0_incoming",
+      "path": "incoming/0 0 [get-save.com].mp4",
+      "present": true,
+      "note": "основное видео «0 ⏎ 0» (копия сервиса загрузки)",
+      "size_bytes": 6520312,
+      "sha256": "758b2e6eaadd197e707c04f1a75256742aca29c29b594099697a5e3f657378ca",
+      "duration_seconds": 142.06,
+      "width": 640,
+      "height": 360,
+      "fps": 30.0,
+      "video_codec": "h264",
+      "ffmpeg_lines": [
+        "Duration: 00:02:22.06, start: 0.000000, bitrate: 367 kb/s",
+        "Stream #0:0[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 640x360 [SAR 1:1 DAR 16:9], 268 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+        "Stream #0:1[0x2](rus): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 96 kb/s (default)"
+      ],
+      "sei_uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "sei_uuid_count_in_file": 0,
+      "sei_ascii_count_in_file": 0,
+      "sei_canonical_nal_count": 0,
+      "ffmpeg_encoder_tag": "0[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 640x360 [SAR 1:1 DAR 16:9], 268 kb/s, 30 fps, 30 tbr, 15360 tbn (default)"
+    },
+    {
+      "key": "source_0_0_chat_export",
+      "path": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/0_0.mp4",
+      "present": true,
+      "note": "основное видео «0 ⏎ 0» (загрузка в чат, 1280×720, содержит SEI)",
+      "size_bytes": 12887133,
+      "sha256": "24751c775baac4b49884322046de9f0f3b9f26db893c34ef0bc6fe8e2ec2658a",
+      "duration_seconds": 142.06,
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0,
+      "video_codec": "h264",
+      "ffmpeg_lines": [
+        "Duration: 00:02:22.06, start: 0.000000, bitrate: 725 kb/s",
+        "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1280x720 [SAR 1:1 DAR 16:9], 590 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+        "Stream #0:1[0x2](rus): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 128 kb/s (default)"
+      ],
+      "sei_uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "sei_uuid_count_in_file": 27,
+      "sei_ascii_count_in_file": 27,
+      "sei_canonical_nal_count": 27,
+      "ffmpeg_encoder_tag": "0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1280x720 [SAR 1:1 DAR 16:9], 590 kb/s, 30 fps, 30 tbr, 15360 tbn (default)"
+    },
+    {
+      "key": "source_0_0_fan_copy",
+      "path": "data/extracted/archives/this_serves_no_purpose/this serves no purpose/0 0.mp4",
+      "present": true,
+      "note": "основное видео «0 ⏎ 0» (внутри фанатского архива)",
+      "size_bytes": 10903545,
+      "sha256": "1038ec6caed5e7471747886b0c2023bae71f34592e64071688ca3b8407007971",
+      "duration_seconds": 142.06,
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0,
+      "video_codec": "h264",
+      "ffmpeg_lines": [
+        "Duration: 00:02:22.06, start: 0.000000, bitrate: 614 kb/s",
+        "Stream #0:0[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1280x720 [SAR 1:1 DAR 16:9], 477 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+        "Stream #0:1[0x2](rus): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 128 kb/s (default)"
+      ],
+      "sei_uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "sei_uuid_count_in_file": 0,
+      "sei_ascii_count_in_file": 0,
+      "sei_canonical_nal_count": 0,
+      "ffmpeg_encoder_tag": "0[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1280x720 [SAR 1:1 DAR 16:9], 477 kb/s, 30 fps, 30 tbr, 15360 tbn (default)"
+    },
+    {
+      "key": "hour_0_incoming",
+      "path": "incoming/0 [get-save.com].mp4",
+      "present": true,
+      "note": "скрытая цепочка 3: часовое «0»",
+      "size_bytes": 54697241,
+      "sha256": "0e8f08ffa9cb9c2405069e7cfd927c1991451e944930c88caa9a50a889f08772",
+      "duration_seconds": 3600.07,
+      "width": 640,
+      "height": 360,
+      "fps": 30.0,
+      "video_codec": "h264",
+      "ffmpeg_lines": [
+        "Duration: 01:00:00.07, start: 0.000000, bitrate: 121 kb/s",
+        "Stream #0:0[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 640x360 [SAR 1:1 DAR 16:9], 22 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+        "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 95 kb/s (default)"
+      ],
+      "sei_uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "sei_uuid_count_in_file": 0,
+      "sei_ascii_count_in_file": 0,
+      "sei_canonical_nal_count": 0,
+      "ffmpeg_encoder_tag": "0[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 640x360 [SAR 1:1 DAR 16:9], 22 kb/s, 30 fps, 30 tbr, 15360 tbn (default)"
+    },
+    {
+      "key": "end_incoming",
+      "path": "incoming/конец [get-save.com] (1).mp4",
+      "present": true,
+      "note": "скрытая цепочка 6: «конец» (копия сервиса загрузки 640×360)",
+      "size_bytes": 1346923,
+      "sha256": "ea5accab7735a0e3d58ebee1d29e185deb5b7fe6d6e23a82d48837958bd42fb9",
+      "duration_seconds": 60.07,
+      "width": 640,
+      "height": 360,
+      "fps": 29.97,
+      "video_codec": "h264",
+      "ffmpeg_lines": [
+        "Duration: 00:01:00.07, start: 0.000000, bitrate: 179 kb/s",
+        "Stream #0:0[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 640x360 [SAR 1:1 DAR 16:9], 79 kb/s, 29.97 fps, 29.97 tbr, 30k tbn (default)",
+        "Stream #0:1[0x2](eng): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 96 kb/s (default)"
+      ],
+      "sei_uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "sei_uuid_count_in_file": 0,
+      "sei_ascii_count_in_file": 0,
+      "sei_canonical_nal_count": 0,
+      "ffmpeg_encoder_tag": "0[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 640x360 [SAR 1:1 DAR 16:9], 79 kb/s, 29.97 fps, 29.97 tbr, 30k tbn (default)"
+    },
+    {
+      "key": "end_chat_export",
+      "path": "data/extracted/chat_exports/ChatExport_2026-12-18/files/конец.mp4",
+      "present": true,
+      "note": "скрытая цепочка 6: «конец» (загрузка в чат, 854×480, содержит SEI)",
+      "size_bytes": 2845255,
+      "sha256": "4131ecd45c5199df2226e4937735d16b0d8e90cc461409f24388d743b83d6cfe",
+      "duration_seconds": 60.07,
+      "width": 854,
+      "height": 480,
+      "fps": 29.97,
+      "video_codec": "h264",
+      "ffmpeg_lines": [
+        "Duration: 00:01:00.07, start: 0.000000, bitrate: 378 kb/s",
+        "Stream #0:0[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 854x480 [SAR 1:1 DAR 427:240], 142 kb/s, 29.97 fps, 29.97 tbr, 30k tbn (default)",
+        "Stream #0:1[0x2](eng): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 128 kb/s (default)",
+        "Stream #0:2[0x0]: Video: png, rgb24(pc, gbr/unknown/unknown), 1280x720, 90k tbr, 90k tbn (attached pic)"
+      ],
+      "sei_uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "sei_uuid_count_in_file": 10,
+      "sei_ascii_count_in_file": 10,
+      "sei_canonical_nal_count": 10,
+      "ffmpeg_encoder_tag": "0[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 854x480 [SAR 1:1 DAR 427:240], 142 kb/s, 29.97 fps, 29.97 tbr, 30k tbn (default)"
+    },
+    {
+      "key": "episode3_incoming",
+      "path": "incoming/майнкрафт летс плей серия 3 [get-save.com] (1).mp4",
+      "present": true,
+      "note": "скрытая цепочка 1: «серия 3»",
+      "size_bytes": 44293920,
+      "sha256": "32ead36b1fd306523ef89cb86ccb254278cfe86464aad79d9abcc374424bb798",
+      "duration_seconds": 600.05,
+      "width": 640,
+      "height": 360,
+      "fps": 29.97,
+      "video_codec": "h264",
+      "ffmpeg_lines": [
+        "Duration: 00:10:00.05, start: 0.000000, bitrate: 590 kb/s",
+        "Stream #0:0[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 640x360 [SAR 1:1 DAR 16:9], 491 kb/s, 29.97 fps, 29.97 tbr, 30k tbn (default)",
+        "Stream #0:1[0x2](eng): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 96 kb/s (default)"
+      ],
+      "sei_uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "sei_uuid_count_in_file": 0,
+      "sei_ascii_count_in_file": 0,
+      "sei_canonical_nal_count": 0,
+      "ffmpeg_encoder_tag": "0[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 640x360 [SAR 1:1 DAR 16:9], 491 kb/s, 29.97 fps, 29.97 tbr, 30k tbn (default)"
+    },
+    {
+      "key": "episode666_incoming",
+      "path": "incoming/майнкрафт летс плей серия 666 [get-save.com].mp4",
+      "present": true,
+      "note": "скрытая цепочка 2: «серия 666»",
+      "size_bytes": 18352581,
+      "sha256": "af55b660235d2c933d6733bb60ed84309934c05b363d03b55b1f97d494fd8ddb",
+      "duration_seconds": 300.09,
+      "width": 640,
+      "height": 360,
+      "fps": 29.97,
+      "video_codec": "h264",
+      "ffmpeg_lines": [
+        "Duration: 00:05:00.09, start: 0.000000, bitrate: 489 kb/s",
+        "Stream #0:0[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 640x360 [SAR 1:1 DAR 16:9], 390 kb/s, 29.97 fps, 29.97 tbr, 30k tbn (default)",
+        "Stream #0:1[0x2](eng): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 95 kb/s (default)"
+      ],
+      "sei_uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "sei_uuid_count_in_file": 0,
+      "sei_ascii_count_in_file": 0,
+      "sei_canonical_nal_count": 0,
+      "ffmpeg_encoder_tag": "0[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 640x360 [SAR 1:1 DAR 16:9], 390 kb/s, 29.97 fps, 29.97 tbr, 30k tbn (default)"
+    },
+    {
+      "key": "congrats_incoming",
+      "path": "incoming/поздравляем [get-save.com].mp4",
+      "present": true,
+      "note": "скрытая цепочка 5: «поздравляем»",
+      "size_bytes": 689650,
+      "sha256": "c992f48e69ad12dfc3ffb5d90f9d3a4e41cecb44628270f89420e677776ae85b",
+      "duration_seconds": 30.09,
+      "width": 640,
+      "height": 360,
+      "fps": 29.97,
+      "video_codec": "h264",
+      "ffmpeg_lines": [
+        "Duration: 00:00:30.09, start: 0.000000, bitrate: 183 kb/s",
+        "Stream #0:0[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 640x360 [SAR 1:1 DAR 16:9], 83 kb/s, 29.97 fps, 29.97 tbr, 30k tbn (default)",
+        "Stream #0:1[0x2](eng): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 96 kb/s (default)"
+      ],
+      "sei_uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "sei_uuid_count_in_file": 0,
+      "sei_ascii_count_in_file": 0,
+      "sei_canonical_nal_count": 0,
+      "ffmpeg_encoder_tag": "0[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 640x360 [SAR 1:1 DAR 16:9], 83 kb/s, 29.97 fps, 29.97 tbr, 30k tbn (default)"
+    },
+    {
+      "key": "webcam_clip_video20",
+      "path": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/video_20@17-12-2026_20-53-28.mp4",
+      "present": true,
+      "note": "клип с веб-камеры 5,3 с, отправлен участником чата; содержит тот же SEI один раз",
+      "size_bytes": 470553,
+      "sha256": "3535c5836779117f90da902bcecff0972b5e03e9e2eb8e16458f7b645b43a818",
+      "duration_seconds": 5.32,
+      "width": 1280,
+      "height": 596,
+      "fps": 29.97,
+      "video_codec": "h264",
+      "ffmpeg_lines": [
+        "Duration: 00:00:05.32, start: 0.000000, bitrate: 707 kb/s",
+        "Stream #0:0[0x1](eng): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1280x596 [SAR 1:1 DAR 320:149], 582 kb/s, 29.97 fps, 29.97 tbr, 90k tbn (default)",
+        "Stream #0:1[0x2](eng): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 128 kb/s (default)"
+      ],
+      "sei_uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "sei_uuid_count_in_file": 1,
+      "sei_ascii_count_in_file": 1,
+      "sei_canonical_nal_count": 1,
+      "ffmpeg_encoder_tag": "0[0x1](eng): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1280x596 [SAR 1:1 DAR 320:149], 582 kb/s, 29.97 fps, 29.97 tbr, 90k tbn (default)"
+    }
+  ],
+  "sei_hits": [
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/0_0.mp4",
+      "offset": 132505,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "layout": "non-canonical"
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/0_0.mp4",
+      "offset": 1045155,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/0_0.mp4",
+      "offset": 1819609,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/0_0.mp4",
+      "offset": 2714545,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/0_0.mp4",
+      "offset": 2958802,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/0_0.mp4",
+      "offset": 3653987,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/0_0.mp4",
+      "offset": 3823639,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/0_0.mp4",
+      "offset": 4185392,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/0_0.mp4",
+      "offset": 4321105,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/0_0.mp4",
+      "offset": 4524503,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/0_0.mp4",
+      "offset": 4840174,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/0_0.mp4",
+      "offset": 5020637,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/0_0.mp4",
+      "offset": 5170544,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/0_0.mp4",
+      "offset": 5321249,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/0_0.mp4",
+      "offset": 5788775,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/0_0.mp4",
+      "offset": 6004273,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/0_0.mp4",
+      "offset": 6153598,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/0_0.mp4",
+      "offset": 6754183,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/0_0.mp4",
+      "offset": 7037450,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/0_0.mp4",
+      "offset": 7467829,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/0_0.mp4",
+      "offset": 8116850,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/0_0.mp4",
+      "offset": 8465466,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/0_0.mp4",
+      "offset": 8672219,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/0_0.mp4",
+      "offset": 8905658,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/0_0.mp4",
+      "offset": 9120377,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/0_0.mp4",
+      "offset": 10624108,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/0_0.mp4",
+      "offset": 12093100,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-18/files/конец.mp4",
+      "offset": 818491,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "layout": "non-canonical"
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-18/files/конец.mp4",
+      "offset": 966541,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-18/files/конец.mp4",
+      "offset": 1112130,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-18/files/конец.mp4",
+      "offset": 1281513,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-18/files/конец.mp4",
+      "offset": 1672676,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-18/files/конец.mp4",
+      "offset": 1877723,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-18/files/конец.mp4",
+      "offset": 2139101,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-18/files/конец.mp4",
+      "offset": 2323372,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-18/files/конец.mp4",
+      "offset": 2597054,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-18/files/конец.mp4",
+      "offset": 2714577,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    },
+    {
+      "file": "data/extracted/chat_exports/ChatExport_2026-12-17/video_files/video_20@17-12-2026_20-53-28.mp4",
+      "offset": 27738,
+      "uuid": "a4dcf53f-130a-291c-9bd6-1ac002e6bdab",
+      "payload_ascii": "10940707075372865514",
+      "payload_hex": "313039343037303730373533373238363535313400",
+      "nal_length": 41
+    }
+  ]
+}

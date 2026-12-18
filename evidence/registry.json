@@ -1,0 +1,115 @@
+{
+  "description": "Реестр SHA-256 всех файлов в evidence/. Сгенерирован механически скриптом scripts/build_catalog.py.",
+  "file_count": 12,
+  "total_bytes": 13500658,
+  "files": [
+    {
+      "path": "evidence/media/chat_audio_spectrograms_0-8k.png",
+      "bytes": 3697515,
+      "sha256": "a0dc758d6dcb37e3a91c21920b7f31e286c588be200b8321b2f6e0548dd28aa2",
+      "kind": "image/png",
+      "source": "data/extracted/chat_exports/ChatExport_2026-12-17/files/ (аудиовложения чата 0 0.wav, 2 0 0 6 ...wav, o0o.wav)",
+      "producer": "ручная диагностическая отрисовка (сохранена в evidence/)",
+      "description": "Сводная диагностическая спектрограмма 0–8 кГц для WAV-вложений из чата."
+    },
+    {
+      "path": "evidence/media/o0o_wav_spectrogram_text_42-68s.png",
+      "bytes": 1838971,
+      "sha256": "02402b495e3ec50b26d2f73fa5770e21eea1880671f1099099806d3ff514d791",
+      "kind": "image/png",
+      "source": "data/extracted/chat_exports/ChatExport_2026-12-17/files/o0o.wav",
+      "producer": "scripts/audio_spectrograms.py",
+      "description": "Спектрограмма 42–68 с (0,5–6 кГц) файла o0o.wav с текстом на спектрограмме «K24 L24 K26»."
+    },
+    {
+      "path": "evidence/media/source_audio_spectrogram_0-4k.png",
+      "bytes": 766696,
+      "sha256": "999dec66c3c3c796396537d121ee5c2cd0079753f741b3eaddc84cf9096ff9e3",
+      "kind": "image/png",
+      "source": "data/extracted/archives/this_serves_no_purpose/this serves no purpose/для спектограммы.mp3",
+      "producer": "scripts/audio_spectrograms.py",
+      "description": "Полная спектрограмма 0–142 с (0–4 кГц) звука исходного видео; видны 12 числовых меток в порядке появления, включая две «10»."
+    },
+    {
+      "path": "evidence/media/source_audio_spectrogram_0-4s_fullband.png",
+      "bytes": 158116,
+      "sha256": "ff0a40bfb89c35fb750b779cdfd81650ca6f5da81a62ba5ca0511d573750e6ca",
+      "kind": "image/png",
+      "source": "data/extracted/archives/this_serves_no_purpose/this serves no purpose/для спектограммы.mp3",
+      "producer": "scripts/audio_spectrograms.py (более ранний рендер, сохранён в evidence/)",
+      "description": "Первые 4 с звука исходного видео в полной полосе (сохранено из раннего рендера)."
+    },
+    {
+      "path": "evidence/media/source_audio_spectrogram_126-142s_16k.png",
+      "bytes": 1610593,
+      "sha256": "8654ad5c4793c233191649002356a58acc7dfe31d3f1e7714a5bcfb6ea05ad26",
+      "kind": "image/png",
+      "source": "data/extracted/archives/this_serves_no_purpose/this serves no purpose/для спектограммы.mp3",
+      "producer": "scripts/audio_spectrograms.py",
+      "description": "126–142 с, полоса 0–16 кГц: гигантская финальная «6» примерно на 139,4–141,8 с."
+    },
+    {
+      "path": "evidence/media/source_audio_spectrogram_128-135s_fullband.png",
+      "bytes": 814031,
+      "sha256": "518449747893e991f30dd83da909674dde45528b818db01fa973829e50ce2cec",
+      "kind": "image/png",
+      "source": "data/extracted/archives/this_serves_no_purpose/this serves no purpose/для спектограммы.mp3",
+      "producer": "scripts/audio_spectrograms.py",
+      "description": "128–135 с (0–6 кГц): область после второй «10»; новых цифр не появляется."
+    },
+    {
+      "path": "evidence/media/source_audio_spectrogram_134-142s_fullband.png",
+      "bytes": 878351,
+      "sha256": "95f4393206d1e8bc7c9e091798e82fe67b43a18fa13197b6b1606e0ac1e22353",
+      "kind": "image/png",
+      "source": "data/extracted/archives/this_serves_no_purpose/this serves no purpose/для спектограммы.mp3",
+      "producer": "ручная диагностическая отрисовка (сохранена в evidence/)",
+      "description": "Вид 134–142 с в полной полосе: финальная гигантская «6»."
+    },
+    {
+      "path": "evidence/media/source_audio_spectrogram_9_18-28s.png",
+      "bytes": 196538,
+      "sha256": "0a825960acadfb8dc458ee44dd968fe7b85f0988a4791cb47c0335036cc78c78",
+      "kind": "image/png",
+      "source": "data/extracted/archives/this_serves_no_purpose/this serves no purpose/для спектограммы.mp3",
+      "producer": "ручная диагностическая отрисовка (сохранена в evidence/)",
+      "description": "Диагностический вид 18–28 с возле метки «9» и позиций первых букв."
+    },
+    {
+      "path": "evidence/media/source_audio_spectrogram_end_126-142s.png",
+      "bytes": 441181,
+      "sha256": "6de3cb971e827dac60fd2336740e4ffe2fad037263f437bb772372b5e573737e",
+      "kind": "image/png",
+      "source": "data/extracted/archives/this_serves_no_purpose/this serves no purpose/для спектограммы.mp3",
+      "producer": "scripts/audio_spectrograms.py",
+      "description": "126–142 с (0–1200 Гц): вторая «10» заканчивается примерно на 130 с."
+    },
+    {
+      "path": "evidence/media/source_audio_spectrogram_end_channels_125-142s.png",
+      "bytes": 2829274,
+      "sha256": "0406d6089dbfc9a19371c62fc366f82c37cf3b430e08af159128f4a4dc515f10",
+      "kind": "image/png",
+      "source": "data/extracted/archives/this_serves_no_purpose/this serves no purpose/для спектограммы.mp3",
+      "producer": "ручная диагностическая отрисовка (сохранена в evidence/)",
+      "description": "Сравнение левого и правого каналов на участке 125–142 с."
+    },
+    {
+      "path": "evidence/media/source_audio_spectrogram_start_0-12s.png",
+      "bytes": 266502,
+      "sha256": "6a439ba381708b659fe1441ebffe54c60efda99c0dfaf331425d6dcf5f45dab4",
+      "kind": "image/png",
+      "source": "data/extracted/archives/this_serves_no_purpose/this serves no purpose/для спектограммы.mp3",
+      "producer": "scripts/audio_spectrograms.py",
+      "description": "Первые 12 с (0–4 кГц): всплески морзе-кода на 1 кГц примерно на 3–9 с (YOUTUBE.COM/WATCH?V=)."
+    },
+    {
+      "path": "evidence/tables/video_metadata.csv",
+      "bytes": 2890,
+      "sha256": "5c16636b0bbed998747bf64435869468095dd1e49829d3a73ecd1998b5abe3f8",
+      "kind": "table/csv",
+      "source": "data/generated/video/video_metadata.json",
+      "producer": "scripts/video_metadata.py",
+      "description": "Табличный экспорт проверенных видеофайлов: размеры, длительность, число срабатываний SEI UUID/полезной нагрузки."
+    }
+  ]
+}

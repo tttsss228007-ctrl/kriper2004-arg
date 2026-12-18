@@ -1,0 +1,59 @@
+{
+  "input": {
+    "n_hex": "a202adab54b18f3db7ee00deaa4c88a5629e39ad6ce84595c0f581bd8644a5396b1bc0ba3df054280fb44b3512c4390b44b32a387442ca70cbb1c98a435049c06a1247b20efa0e68406fa4a02273bddf62c55a0c6e954f4e5ec69a15d554f9d96fafebdae0d217aa58f2ac8e8b4443657402bb3048374a3b1844d65d9df3f07f",
+    "e": 65537
+  },
+  "verify": {
+    "n_bits": 1024,
+    "n_bytes": 128,
+    "n_odd": true,
+    "n_mod_3": 1,
+    "n_mod_5": 2,
+    "e": 65537,
+    "e_common": true,
+    "n_probable_prime": false,
+    "c_bits": 1020,
+    "c_bytes": 128,
+    "c_lt_n": true,
+    "c_sha256": "309344fc892691654e453e48250a45163d44a100138e6c47669dd9b9fea3570e",
+    "oaep_sha256_max_message_bytes": 62
+  },
+  "attacks": {
+    "small_factors_1e6": {
+      "limit": 1000000,
+      "factors": [],
+      "seconds": 0.773
+    },
+    "fermat": {
+      "limit": 1000000,
+      "result": null,
+      "seconds": 2.221
+    },
+    "wiener": {
+      "result": null,
+      "seconds": 0.0
+    },
+    "pollard_pm1": {
+      "b1": 100000,
+      "factor": null,
+      "seconds": 0.248
+    }
+  },
+  "conclusion": {
+    "factors_found": false,
+    "private_key_recovered": false,
+    "plaintext_recovered": false,
+    "seconds_total": 3.894,
+    "note": "Закрытый ключ не восстановлен. Отрицательный результат ограниченной атаки не является доказательством того, что модуль неразложим."
+  },
+  "factordb": {
+    "id": 1100000016314075127,
+    "status": "C",
+    "factors": [
+      [
+        "113767615695655141789911961836627855156994902457402713180932291488667378946929372713368277967145191211722107119000550814496248387198919490530591511846511266073728320240112818586165449544382414768093563244363717156076943320319935322101714309789020792638511269992649323614189499068861662619150719880819761213567",
+        1
+      ]
+    ]
+  }
+}

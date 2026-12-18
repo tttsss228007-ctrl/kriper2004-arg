@@ -1,0 +1,113 @@
+{
+  "generated_utc": "2026-12-17T23:24:29Z",
+  "input": {
+    "n_hex": "a202adab54b18f3db7ee00deaa4c88a5629e39ad6ce84595c0f581bd8644a5396b1bc0ba3df054280fb44b3512c4390b44b32a387442ca70cbb1c98a435049c06a1247b20efa0e68406fa4a02273bddf62c55a0c6e954f4e5ec69a15d554f9d96fafebdae0d217aa58f2ac8e8b4443657402bb3048374a3b1844d65d9df3f07f",
+    "n_bits": 1024,
+    "e": 65537,
+    "c_b64": "CiDCtRTjlqBj7ambkFrznmadXloFrzeCJxffEM7F5/TEzIFOkaMbM1Wazc6Hp46cOv3aZNzV/R4T0QNzGjlSlqD+n4q2Yvl9CGJ1/jOk+w83pNpLjRjVu+byRM7m9kb5L9g2wx5aQxCQyNHSoFX9mxHWGJC1dkKTyh5AqiqG+ek=",
+    "c_sha256": "309344fc892691654e453e48250a45163d44a100138e6c47669dd9b9fea3570e",
+    "c_bits": 1020,
+    "c_lt_n": true,
+    "gcd_c_n": "1",
+    "jacobi_c_n": -1
+  },
+  "attacks": {
+    "trial_division": {
+      "limit": 1000000,
+      "factors": [],
+      "cofactor_bits": 1024,
+      "seconds": 0.753
+    },
+    "fermat_10m": {
+      "limit": 10000000,
+      "result": null,
+      "seconds": 24.729
+    },
+    "wiener": {
+      "result": null,
+      "seconds": 0.0
+    },
+    "brent_rho": [
+      {
+        "seed": 2,
+        "factor": null,
+        "iterations": 25165950,
+        "seconds": 75.541,
+        "exhausted": true
+      },
+      {
+        "seed": 3,
+        "factor": null,
+        "iterations": 25165950,
+        "seconds": 65.213,
+        "exhausted": true
+      },
+      {
+        "seed": 5,
+        "factor": null,
+        "iterations": 25165950,
+        "seconds": 63.291,
+        "exhausted": true
+      }
+    ],
+    "ecm_small": {
+      "curves_requested": 60,
+      "curves_done": 60,
+      "b1": 2000,
+      "b2": 20000,
+      "factor": null,
+      "seconds": 162.854,
+      "time_capped": false
+    },
+    "ecm_medium": {
+      "curves_requested": 40,
+      "curves_done": 40,
+      "b1": 11000,
+      "b2": 110000,
+      "factor": null,
+      "seconds": 396.732,
+      "time_capped": false
+    },
+    "roca": {
+      "method": "быстрый отпечаток crocs-muni (необходимое условие)",
+      "primes_checked": 38,
+      "failed_primes": [
+        11,
+        17,
+        19,
+        37,
+        53,
+        61,
+        71,
+        97,
+        109,
+        127,
+        151,
+        157
+      ],
+      "fingerprint_present": false,
+      "conclusion": "не уязвим к ROCA"
+    },
+    "perfect_power": {
+      "is_power": false,
+      "note": "gmpy2.is_power проверяет, является ли число точной совершенной степенью"
+    }
+  },
+  "conclusion": {
+    "factors_found": false,
+    "private_key_recovered": false,
+    "plaintext_recovered": false,
+    "seconds_total": 789.899,
+    "note": "Все проверки ограничены. Ни один результат здесь не доказывает, что модуль неразложим; он лишь фиксирует, что эти методы ничего не нашли в указанных границах."
+  },
+  "factordb": {
+    "id": 1100000016314075127,
+    "status": "C",
+    "factors": [
+      [
+        "113767615695655141789911961836627855156994902457402713180932291488667378946929372713368277967145191211722107119000550814496248387198919490530591511846511266073728320240112818586165449544382414768093563244363717156076943320319935322101714309789020792638511269992649323614189499068861662619150719880819761213567",
+        1
+      ]
+    ]
+  }
+}

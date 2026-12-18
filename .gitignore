@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+build/
+dist/
+.mypy_cache/
+.ruff_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Крупные полученные оригиналы и рабочие копии (хранятся локально, никогда не попадают в Git)
+incoming/
+data/raw/
+
+# Распакованные архивы, экспорты чата, вложения участников и производные медиа
+data/extracted/
+data/processed/
+
+# Дампы кадров видео слишком велики; JSON с метаданными отслеживается
+data/processed/video/
+
+# Секреты и локальная конфигурация
+.env
+.env.*
+*.key
+*.p12
+*.pfx
+secrets/
+.obsidian/
+
+# Временные и локальные журналы
+*.log
+*.tmp
+*.bak
+~$*
+
+# Необязательные локальные инструменты
+node_modules/
