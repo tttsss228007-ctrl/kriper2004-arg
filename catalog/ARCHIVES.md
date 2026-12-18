@@ -3,7 +3,7 @@
 Статус: только инвентарные факты (**CONFIRMED** по `data/MANIFEST.csv`, SHA-256 можно пересчитать).
 
 Сами архивы остаются там, где были получены или распакованы; ничего не перепаковывалось.
-`data/MANIFEST.csv` — канонический полный манифест (2 093 строки); `catalog/FILE_MANIFEST.csv` —
+`data/MANIFEST.csv` — канонический полный манифест (строк: 2 091); `catalog/FILE_MANIFEST.csv` —
 нормализованная копия в требуемом для архива формате.
 
 ## 1. Основные архивы
@@ -39,5 +39,5 @@
 | F-00171 | `ПО САЙТУ.zip` | zip | 1,962,675 | `a0006d69d35b9b87b4eb8d6a421ab789ec5f22ede58209bebdb3b37b4dd4d9c9` | `data/extracted/chat_exports/ChatExport_2026-12-17/files/ПО САЙТУ.zip` |
 | F-02076 | `ChatExport_2026-12-17.rar` | rar | 340,637,844 | `2e54458591e8a4d2e57134d8e422ca067227ecd7dd08caa74c57dd5bb5e2f576` | `data/raw/archives/ChatExport_2026-12-17.rar` |
 | F-02077 | `ChatExport_2026-12-18.rar` | rar | 27,098,698 | `a0a31c0cc59dff03ec6753b1986f7c8297a9d6fe4c78951991fd46328c28eef8` | `data/raw/archives/ChatExport_2026-12-18.rar` |
-| F-02087 | `ChatExport_2026-12-17.rar` | rar | 340,637,844 | `2e54458591e8a4d2e57134d8e422ca067227ecd7dd08caa74c57dd5bb5e2f576` | `incoming/ChatExport_2026-12-17.rar` |
-| F-02088 | `ChatExport_2026-12-18.rar` | rar | 27,098,698 | `a0a31c0cc59dff03ec6753b1986f7c8297a9d6fe4c78951991fd46328c28eef8` | `incoming/ChatExport_2026-12-18.rar` |
+| F-02086 | `ChatExport_2026-12-17.rar` | rar | 340,637,844 | `2e54458591e8a4d2e57134d8e422ca067227ecd7dd08caa74c57dd5bb5e2f576` | `incoming/ChatExport_2026-12-17.rar` |
+| F-02087 | `ChatExport_2026-12-18.rar` | rar | 27,098,698 | `a0a31c0cc59dff03ec6753b1986f7c8297a9d6fe4c78951991fd46328c28eef8` | `incoming/ChatExport_2026-12-18.rar` |

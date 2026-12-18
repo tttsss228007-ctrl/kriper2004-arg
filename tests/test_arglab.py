@@ -313,7 +313,7 @@ def test_catalog_file_manifest_schema_and_row_count():
         "description",
         "related_documents",
     ]
-    assert len(source_rows) == len(catalog_rows) == 2093
+    assert len(source_rows) == len(catalog_rows) == 2091
     for source_row, catalog_row in zip(source_rows, catalog_rows):
         assert catalog_row["id"] == source_row["id"]
         assert catalog_row["path"] == source_row["working_path"]

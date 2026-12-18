@@ -1,6 +1,6 @@
 # KRIPER2004 ARG LAB — сводка по репозиторию
 
-Сгенерировано 2026-12-18 01:42 UTC командой `arglab report`.
+Сгенерировано 2026-12-18 06:46 UTC командой `arglab report`.
 
 Это механический снимок данных. Он не содержит интерпретаций.
 
@@ -8,8 +8,8 @@
 
 | Корень | Файлов |
 |---|---:|
-| `incoming` | 9 |
-| `data/raw` | 9 |
+| `incoming` | 8 |
+| `data/raw` | 8 |
 | `data/extracted` | 2075 |
 | `data/processed` | 69 |
 | `data/manifests` | 1 |
@@ -19,7 +19,7 @@
 | `research` | 6 |
 | `reports` | 5 |
 | `src/arglab` | 18 |
-| `tests` | 3 |
+| `tests` | 2 |
 
 ## Экспорты чата
 

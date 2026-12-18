@@ -89,8 +89,6 @@ RELATED: list[tuple[str, str]] = [
     ("конец.mp4", "investigation/video/README.md"),
     ("video_20@17-12-2026_20-53-28.mp4", "investigation/video/README.md"),
     ("для спектограммы.mp3", "research/audio/README.md"),
-    ("Vставленный Markdown.md", "reports/FINAL_REPORT.md"),
-    ("Вставленный Markdown.md", "docs/investigation-history.md"),
 ]
 
 # Метаданные реестра доказательств. Каждый файл в evidence/ должен быть указан
@@ -232,6 +230,10 @@ def _human_bytes(value: int) -> str:
     return f"{value:,}"
 
 
+def _spaced_int(value: int) -> str:
+    return f"{value:,}".replace(",", " ")
+
+
 def build_archives_md(rows: list[dict[str, str]]) -> None:
     by_path = {row["working_path"]: row for row in rows}
 
@@ -254,7 +256,7 @@ def build_archives_md(rows: list[dict[str, str]]) -> None:
         "Статус: только инвентарные факты (**CONFIRMED** по `data/MANIFEST.csv`, SHA-256 можно пересчитать).",
         "",
         "Сами архивы остаются там, где были получены или распакованы; ничего не перепаковывалось.",
-        "`data/MANIFEST.csv` — канонический полный манифест (2 093 строки); `catalog/FILE_MANIFEST.csv` —",
+        f"`data/MANIFEST.csv` — канонический полный манифест (строк: {_spaced_int(len(rows))}); `catalog/FILE_MANIFEST.csv` —",
         "нормализованная копия в требуемом для архива формате.",
         "",
         "## 1. Основные архивы",
@@ -696,8 +698,8 @@ def build_sources_md() -> None:
         "|---|---:|---|",
     ]
     roles = {
-        "incoming/": "Девять полученных оригиналов (неизменяемые; исключены из Git из-за размера и приватности).",
-        "data/raw/": "Побайтно идентичные рабочие копии девяти оригиналов.",
+        "incoming/": "Полученные оригиналы (неизменяемые; исключены из Git из-за размера и приватности).",
+        "data/raw/": "Побайтно идентичные рабочие копии оригиналов.",
         "data/extracted/": "Распакованные экспорты чата и фанатские архивы (рабочие копии; исключены из Git).",
         "data/processed/": "Производные текстовые и видеоизвлечения, созданные инструментами (исключены из Git).",
         "data/generated/": "Небольшие сгенерированные JSON-факты, включённые в Git.",
@@ -864,6 +866,7 @@ def build_investigation_status() -> None:
 def build_previous_attempts() -> None:
     """Реестр отрицательных, неоднозначных и непроверенных попыток."""
     items = load_hypotheses()
+    rows = load_manifest()
     bounded = _load_json(ROOT / "data/generated/rsa/bounded_attacks.json")
     attacks = bounded.get("attacks", {}) if isinstance(bounded, dict) else {}
 
@@ -938,7 +941,7 @@ def build_previous_attempts() -> None:
         "- NFS/GNFS или любая общая факторизация 1024-битного числа в большом объёме.",
         "- Неограниченные p−1 / p+1, ECM за пределами записанных кривых или неизвестные слабости RNG.",
         "- Все звуковые полосы каждого файла всеми стеганографическими методами.",
-        "- Внешний или приватный материал, отсутствующий в инвентаре из 2 093 файлов.",
+        f"- Внешний или приватный материал, отсутствующий в инвентаре (файлов: {_spaced_int(len(rows))}).",
         "",
         "## Воспроизведение",
         "",

@@ -221,22 +221,22 @@ flowchart LR
 
 | Файл / каталог | Содержание |
 |---|---|
-| [`catalog/FILE_MANIFEST.csv`](catalog/FILE_MANIFEST.csv) | 2 093 строки: путь, тип, размер, SHA-256, происхождение и связанные документы. |
-| `data/MANIFEST.csv` | Канонический манифест (2 093 строки; 1 583 203 652 Б; 1 919 уникальных SHA-256; 154 группы дубликатов). |
-| [`catalog/SHA256SUMS.txt`](catalog/SHA256SUMS.txt) | 2 093 контрольные суммы. |
+| [`catalog/FILE_MANIFEST.csv`](catalog/FILE_MANIFEST.csv) | 2 091 строка: путь, тип, размер, SHA-256, происхождение и связанные документы. |
+| `data/MANIFEST.csv` | Канонический манифест (2 091 строка; 1 583 100 416 Б; 1 918 уникальных SHA-256; 153 группы дубликатов). |
+| [`catalog/SHA256SUMS.txt`](catalog/SHA256SUMS.txt) | 2 091 контрольная сумма. |
 | [`catalog/ARCHIVES.md`](catalog/ARCHIVES.md) | Семь отдельных архивов и все строки zip/rar. |
 | [`catalog/ATTACHMENTS.md`](catalog/ATTACHMENTS.md) | Сводная статистика вложений чата без имён участников. |
 | [`catalog/CONTENT_INDEX.md`](catalog/CONTENT_INDEX.md) | Индекс каждого документа с заголовком и метками статуса. |
 | [`catalog/SOURCES.md`](catalog/SOURCES.md) | Реестр источников и локальных каталогов. |
 | [`hypotheses/README.md`](hypotheses/README.md) | Отрендеренный реестр 39 утверждений; источник истины — [`hypotheses/registry.json`](hypotheses/registry.json). |
 | [`evidence/REGISTRY.md`](evidence/REGISTRY.md) | 12 зарегистрированных файлов доказательств и их SHA-256. |
-| [`archive/original-files/README.md`](archive/original-files/README.md) | Девять неизменяемых полученных оригиналов. |
+| [`archive/original-files/README.md`](archive/original-files/README.md) | Восемь неизменяемых полученных оригиналов. |
 
 Оригинальные файлы **не копируются** в `archive/`. Страницы `archive/` —
 это адаптеры, которые указывают на неизменяемые оригиналы и на извлечённые
 рабочие копии:
 
-- `incoming/` — девять полученных оригиналов (видео, RAR-архивы чата, Markdown).
+- `incoming/` — восемь полученных оригиналов (шесть видео и два RAR-архива чата).
 - `data/raw/` — побайтно идентичные копии, используемые инструментами.
 - `data/extracted/` — распакованные экспорты чата и фанатские архивы.
 
@@ -299,8 +299,10 @@ python -m arglab report
 
 - У каждого учтённого файла есть SHA-256 в `data/MANIFEST.csv` и
   `catalog/FILE_MANIFEST.csv`; список контрольных сумм — `catalog/SHA256SUMS.txt`.
-- Девять полученных оригиналов неизменяемы. Извлечение пишет только в
-  `data/extracted/`; ни один оригинал не редактируется и не удаляется.
+- Восемь полученных оригиналов неизменяемы. Извлечение пишет только в
+  `data/extracted/`; содержимое оригиналов не редактируется. Личный Markdown-документ,
+  ранее входивший в `incoming/` и `data/raw/`, удалён 18.12.2026 по запросу
+  владельца; полученные из него производные материалы сохранены.
 - Каждое существенное утверждение несёт одну из меток: **CONFIRMED**,
   **STRONGLY_SUPPORTED**, **PROBABLE**, **HYPOTHESIS**, **UNVERIFIED**,
   **DISPROVEN**, **INCONCLUSIVE**, **NOT_TESTED**.

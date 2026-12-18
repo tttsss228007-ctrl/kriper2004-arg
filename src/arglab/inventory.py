@@ -291,7 +291,7 @@ def write_manifest(records: list[FileRecord], destination: Path | None = None) -
     destination = destination or (paths.DATA / "MANIFEST.csv")
     destination.parent.mkdir(parents=True, exist_ok=True)
     with destination.open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=MANIFEST_FIELDS)
+        writer = csv.DictWriter(handle, fieldnames=MANIFEST_FIELDS, lineterminator="\n")
         writer.writeheader()
         for record in records:
             writer.writerow({key: getattr(record, key) for key in MANIFEST_FIELDS})

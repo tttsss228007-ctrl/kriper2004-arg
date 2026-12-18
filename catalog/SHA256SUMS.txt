@@ -2075,7 +2075,6 @@ a9a51206cd733489386465715f4c6c83e95ab5006f4d121368867eb94d291992  data/extracted
 9556c48cbf7420059429c6de5bdf498deff6507730415cc945e51da1054d98b0  data/extracted/chat_exports/ChatExport_2026-12-18/result.json
 2e54458591e8a4d2e57134d8e422ca067227ecd7dd08caa74c57dd5bb5e2f576  data/raw/archives/ChatExport_2026-12-17.rar
 a0a31c0cc59dff03ec6753b1986f7c8297a9d6fe4c78951991fd46328c28eef8  data/raw/archives/ChatExport_2026-12-18.rar
-dcc5e09ac75af0634477aaebe8515d2d20cffec9a7f172c22ce482c2ff19423a  data/raw/documents/Вставленный Markdown.md
 758b2e6eaadd197e707c04f1a75256742aca29c29b594099697a5e3f657378ca  data/raw/videos/0 0 [get-save.com].mp4
 0e8f08ffa9cb9c2405069e7cfd927c1991451e944930c88caa9a50a889f08772  data/raw/videos/0 [get-save.com].mp4
 ea5accab7735a0e3d58ebee1d29e185deb5b7fe6d6e23a82d48837958bd42fb9  data/raw/videos/конец [get-save.com] (1).mp4
@@ -2086,7 +2085,6 @@ c992f48e69ad12dfc3ffb5d90f9d3a4e41cecb44628270f89420e677776ae85b  data/raw/video
 0e8f08ffa9cb9c2405069e7cfd927c1991451e944930c88caa9a50a889f08772  incoming/0 [get-save.com].mp4
 2e54458591e8a4d2e57134d8e422ca067227ecd7dd08caa74c57dd5bb5e2f576  incoming/ChatExport_2026-12-17.rar
 a0a31c0cc59dff03ec6753b1986f7c8297a9d6fe4c78951991fd46328c28eef8  incoming/ChatExport_2026-12-18.rar
-dcc5e09ac75af0634477aaebe8515d2d20cffec9a7f172c22ce482c2ff19423a  incoming/Вставленный Markdown.md
 ea5accab7735a0e3d58ebee1d29e185deb5b7fe6d6e23a82d48837958bd42fb9  incoming/конец [get-save.com] (1).mp4
 32ead36b1fd306523ef89cb86ccb254278cfe86464aad79d9abcc374424bb798  incoming/майнкрафт летс плей серия 3 [get-save.com] (1).mp4
 af55b660235d2c933d6733bb60ed84309934c05b363d03b55b1f97d494fd8ddb  incoming/майнкрафт летс плей серия 666 [get-save.com].mp4

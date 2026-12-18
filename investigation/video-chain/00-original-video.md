@@ -71,7 +71,7 @@
 
 ## 4. Связанные файлы
 
-- Строка манифеста полученного файла: `F-02085` в
+- Строка манифеста полученного файла: `F-02084` в
   [`../../catalog/FILE_MANIFEST.csv`](../../catalog/FILE_MANIFEST.csv).
 - Исследование аудио: [`../../research/audio/README.md`](../../research/audio/README.md).
 - Доказательства-спектрограммы: [`../../evidence/REGISTRY.md`](../../evidence/REGISTRY.md).

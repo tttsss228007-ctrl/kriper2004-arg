@@ -33,7 +33,7 @@ CSV-таблица `evidence/tables/video_metadata.csv`. Полные значе
 
 | Материал | Локальное расположение | Статус |
 |---|---|---|
-| Девять полученных оригиналов (шесть MP4, два RAR, один Markdown) | `incoming/` | Неизменяемые; хеши в [`../archive/original-files/README.md`](../archive/original-files/README.md) |
+| Восемь полученных оригиналов (шесть MP4, два RAR) | `incoming/` | Неизменяемые; хеши в [`../archive/original-files/README.md`](../archive/original-files/README.md) |
 | Побайтно идентичные рабочие копии | `data/raw/` | Неизменяемые копии |
 | Фанатские изображения, скриншоты и контактные листы | `data/extracted/archives/` | Извлечены; хеши в манифесте |
 | Фотографии чата, видеосообщения, стикеры и файлы участников | `data/extracted/chat_exports/` | **Исключены из Git**; сводные счётчики в [`../catalog/ATTACHMENTS.md`](../catalog/ATTACHMENTS.md) |
